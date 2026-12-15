@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Emit the agent status line into /output/entry.txt for judging."""
+"""Emit the agent status line into /output/entry.txt for judging.
+
+The joke: a promised quick fix, three days and two rewrites later.
+"""
 import os
 from pathlib import Path
 
